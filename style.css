@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+section{
+    min-height: 100vh;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px 0;
+    background-color: rgb(36, 36,36);
+}
+.container{
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+    height: 100%;
+}
+.title{
+    color: white;
+    font-size: 35px;
+    text-align: center;
+    align-items: flex-start;
+}
+form{
+    width: 100%;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+
+form .input{
+    width: 100%;
+}
+form textarea,
+ form #output{
+    width: 75%;
+    min-height: 140px;
+      background-color: rgb(65, 65,65);
+      text-align: left;
+      padding: 10px;
+      color: whitesmoke;
+}
+button{
+    outline: none;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+    color: black;
+    padding: 10px 30px;
+    display: inline-block;
+    font-size: 18px;
+    margin: 15px 0;
+}
+.copy{
+    position: absolute;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    bottom: 1%;
+    right: 14%;
+}
+
+ion-icon{
+    pointer-events: none;
+}
+
